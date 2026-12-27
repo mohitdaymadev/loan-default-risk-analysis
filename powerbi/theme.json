@@ -1,0 +1,13 @@
+{
+  "name": "Loan Default Risk Analysis",
+  "dataColors": [
+    "#13745c",
+    "#c8503c",
+    "#0b2545",
+    "#e3a43b",
+    "#8d99ae"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0b2545",
+  "tableAccent": "#0b2545"
+}

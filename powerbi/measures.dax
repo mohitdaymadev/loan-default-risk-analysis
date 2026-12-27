@@ -1,0 +1,8 @@
+Total Loans = COUNT ( fact_loans[bad_flag] )
+Bad Loans = SUM ( fact_loans[bad_flag] )
+Bad rate % = DIVIDE ( [Bad Loans], [Total Loans] )
+Overall Rate % = CALCULATE ( [Bad rate %], ALL ( fact_loans ) )
+Gap vs Overall = [Bad rate %] - CALCULATE ( [Bad rate %], ALLSELECTED () )
+Loan Amount = SUM ( fact_loans[amount] )
+Bad Loan Amount = CALCULATE ( [Loan Amount], fact_loans[bad_flag] = 1 )
+Monthly Inflow = SUM ( fact_account_month[inflow] )
